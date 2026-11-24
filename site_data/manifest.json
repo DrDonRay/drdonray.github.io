@@ -4,8 +4,8 @@
       "label": "Seeing Life",
       "blurb": "Harshness, beauty, despair, Hope.",
       "lede": "Harshness, beauty, despair, Hope.",
-      "meta_description": "Forty-seven essays and poems by Don Ray on everyday human life — screens, belief, crowds, war, and nature — in its harshness, beauty, despair, and Hope.",
-      "og_description": "Forty-seven essays and poems by Don Ray on everyday human life — screens, belief, crowds, war, and nature — in its harshness, beauty, despair, and Hope.",
+      "meta_description": "Fifty-five essays and poems by Don Ray on everyday human life — screens, belief, crowds, war, and nature — in its harshness, beauty, despair, and Hope.",
+      "og_description": "Fifty-five essays and poems by Don Ray on everyday human life — screens, belief, crowds, war, and nature — in its harshness, beauty, despair, and Hope.",
       "arcs": [
         {
           "label": "Small scenes",
@@ -54,9 +54,9 @@
     "personal-perspective": {
       "label": "Personal Perspective",
       "blurb": "Close, first-person vignettes — mostly animals, mostly mornings.",
-      "lede": "Six close, first-person vignettes — mostly animals, mostly mornings. Ordered from the most concrete and observational to the most abstract, each finds something larger inside a small, specific scene.",
-      "meta_description": "Six close, first-person essays by Don Ray on animals, mornings, and the ordinary moments that carry more than they seem to.",
-      "og_description": "Six close, first-person essays by Don Ray on animals, mornings, and the ordinary moments that carry more than they seem to.",
+      "lede": "Eight close, first-person vignettes — mostly animals, mostly mornings. Ordered from the most concrete and observational to the most abstract, each finds something larger inside a small, specific scene.",
+      "meta_description": "Eight close, first-person essays by Don Ray on animals, mornings, and the ordinary moments that carry more than they seem to.",
+      "og_description": "Eight close, first-person essays by Don Ray on animals, mornings, and the ordinary moments that carry more than they seem to.",
       "arcs": [
         {
           "label": "Animal mornings",
@@ -75,8 +75,8 @@
       "label": "Poetry",
       "blurb": "…or unorthodox attempts at poetry.",
       "lede": "…or unorthodox attempts at poetry.",
-      "meta_description": "Twenty-one poems by Don Ray, or unorthodox attempts at poetry: small moments, a harsh world, faith tested, and the Mystery behind the questions the essays ask.",
-      "og_description": "Twenty-one poems by Don Ray, or unorthodox attempts at poetry: small moments, a harsh world, faith tested, and the Mystery behind the questions the essays ask.",
+      "meta_description": "Twenty-six poems by Don Ray, or unorthodox attempts at poetry: small moments, a harsh world, faith tested, and the Mystery behind the questions the essays ask.",
+      "og_description": "Twenty-six poems by Don Ray, or unorthodox attempts at poetry: small moments, a harsh world, faith tested, and the Mystery behind the questions the essays ask.",
       "arcs": [
         {
           "label": "Small moments",
@@ -111,8 +111,8 @@
       "label": "Naming the Spiritual",
       "blurb": "Unorthodox perspectives of realistic faith.",
       "lede": "Unorthodox perspectives of realistic faith.",
-      "meta_description": "Sixty-six essays and poems by Don Ray on faith called by name — scripture, prayer, Yeshu, and the church — unorthodox perspectives of realistic faith.",
-      "og_description": "Sixty-six essays and poems by Don Ray on faith called by name — scripture, prayer, Yeshu, and the church — unorthodox perspectives of realistic faith.",
+      "meta_description": "Seventy-three essays and poems by Don Ray on faith called by name — scripture, prayer, Yeshu, and the church — unorthodox perspectives of realistic faith.",
+      "og_description": "Seventy-three essays and poems by Don Ray on faith called by name — scripture, prayer, Yeshu, and the church — unorthodox perspectives of realistic faith.",
       "arcs": [
         {
           "label": "Presence in Creation",
@@ -166,8 +166,8 @@
       "label": "The Nameless Spiritual",
       "blurb": "An essay journey launched in ordinary moments, carried by tides and winds of life’s storms, finally landing in the Light of Mystery.",
       "lede": "An essay journey launched in ordinary moments, carried by tides and winds of life’s storms, finally landing in the Light of Mystery.",
-      "meta_description": "Forty-eight essays and poems by Don Ray on the sacred found in ordinary moments, without doctrine — a journey through life’s storms to the Light of Mystery.",
-      "og_description": "Forty-eight essays and poems by Don Ray on the sacred found in ordinary moments, without doctrine — a journey through life’s storms to the Light of Mystery.",
+      "meta_description": "Fifty-four essays and poems by Don Ray on the sacred found in ordinary moments, without doctrine — a journey through life’s storms to the Light of Mystery.",
+      "og_description": "Fifty-four essays and poems by Don Ray on the sacred found in ordinary moments, without doctrine — a journey through life’s storms to the Light of Mystery.",
       "arcs": [
         {
           "label": "Presence in Light and Nature",
@@ -253,8 +253,8 @@
       "label": "Transcendence",
       "blurb": "Futile attempts to capture the ineffable.",
       "lede": "Futile attempts to capture the ineffable.",
-      "meta_description": "Twelve essays and poems by Don Ray reaching past the ordinary toward vision and direct address — futile, perhaps, but earnest attempts to capture the ineffable.",
-      "og_description": "Twelve essays and poems by Don Ray reaching past the ordinary toward vision and direct address — futile, perhaps, but earnest attempts to capture the ineffable.",
+      "meta_description": "Thirteen essays and poems by Don Ray reaching past the ordinary toward vision and direct address — futile, perhaps, but earnest attempts to capture the ineffable.",
+      "og_description": "Thirteen essays and poems by Don Ray reaching past the ordinary toward vision and direct address — futile, perhaps, but earnest attempts to capture the ineffable.",
       "arcs": [
         {
           "label": "Grounded moments",
@@ -2163,12 +2163,317 @@
       "meta_description": "A poem by Don Ray assuring the distant and defended reader that Love will find them, gently, in its own time.",
       "og_description": "Assuring the distant and defended reader that Love will find them, gently, in its own time.",
       "title": "You Will Be Touched"
+    },
+    "summoned-forth": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "The stunning inconsistencies and oversights of Artificial Intelligence answers profoundly testify to the unreliability of this force we have summoned forth.",
+          "rank": 186,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on artificial intelligence as a force summoned for profit and power, and the individual acts of compassion that keep the Light alive.",
+      "og_description": "Artificial intelligence as a force summoned for profit and power, and the individual acts that keep the Light alive.",
+      "title": "Summoned Forth",
+      "added": "2026-11-23"
+    },
+    "we-lost-it": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "This is too complex. Of course humans have lost control of the software.",
+          "rank": 183,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray, written amid software failures, on how humans have lost understanding and control of the digital structures they built.",
+      "og_description": "Written amid software failures: how humans have lost understanding and control of the digital structures they built.",
+      "title": "We Lost It",
+      "added": "2026-11-23"
+    },
+    "trapped-within-our-imagined-reality": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "Interaction Reality is a higher reality than the internally generated reality of imagination.",
+          "rank": 225,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on how screens and comfort let people live inside imagined reality, ignoring the shared reality that once kept us together.",
+      "og_description": "How screens and comfort let people live inside imagined reality, ignoring the shared reality that once kept us together.",
+      "title": "Trapped Within our Imagined Reality",
+      "added": "2026-11-23"
+    },
+    "growing-through-outrage": {
+      "memberships": {
+        "naming-the-spiritual": {
+          "excerpt": "It is necessary to deeply feel the suffering of the world so that we may know its reality in the essence of our soul.",
+          "rank": 295,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on feeling the suffering of the world deeply while holding to faith, the Comforter, and eternal Purpose.",
+      "og_description": "Feeling the suffering of the world deeply while holding to faith, the Comforter, and eternal Purpose.",
+      "title": "Growing Through Outrage",
+      "added": "2026-11-23"
+    },
+    "fear-in-perspective": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "Every day poses another “this cannot be” moment, or two or three or ten.",
+          "rank": 156,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "Every day poses another “this cannot be” moment, or two or three or ten.",
+          "rank": 305,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "seeing-life": {
+          "excerpt": "Every day poses another “this cannot be” moment, or two or three or ten.",
+          "rank": 265,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on fear in frightening times: fear in Hope, fear for others, fear the momentary while secure in the eternal.",
+      "og_description": "Fear in frightening times: fear in Hope, fear for others, fear the momentary while secure in the eternal.",
+      "title": "Fear in Perspective",
+      "added": "2026-11-23"
+    },
+    "triumph-over-the-human-spirit": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "We face a danger to interhuman Unity that is unparalleled and incomprehensible.",
+          "rank": 153,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "seeing-life": {
+          "excerpt": "We face a danger to interhuman Unity that is unparalleled and incomprehensible.",
+          "rank": 189,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on the unrecognized assault on independent thought, and choosing which values to carry as we flee the digital storm.",
+      "og_description": "The unrecognized assault on independent thought, and choosing which values to carry as we flee the digital storm.",
+      "title": "Triumph Over the Human Spirit",
+      "added": "2026-11-23"
+    },
+    "vapid-danger": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "Bothered by the automatic responses to a friend’s text message photos.",
+          "rank": 155,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on emoji replies and \"praise\" services: how shallow, automatic responses condition us, and how we might reclaim our souls.",
+      "og_description": "Emoji replies and \"praise\" services: how shallow, automatic responses condition us, and how we might reclaim our souls.",
+      "title": "Vapid Danger",
+      "added": "2026-11-23"
+    },
+    "pending-history-of-flight": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "Such a stunning juxtaposition.",
+          "rank": 475,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray contrasting a celebrity spaceflight with seventy-year-old DC-3s flying cargo in Colombia, and asking what history will make of each.",
+      "og_description": "A celebrity spaceflight and seventy-year-old DC-3s flying cargo in Colombia: what will history make of each?",
+      "title": "Pending History of Flight",
+      "added": "2026-11-23"
+    },
+    "senseless-comfort": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "So do we really think we will get a report card in Heaven?",
+          "rank": 225,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "So do we really think we will get a report card in Heaven?",
+          "rank": 425,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "An essay and poem by Don Ray on what may await us after death: not a report card but learning, and an inexplicable comfort that will softly embrace.",
+      "og_description": "Not a report card but learning, and an inexplicable comfort that will softly embrace.",
+      "title": "Senseless Comfort",
+      "added": "2026-11-23"
+    },
+    "the-silly-church": {
+      "memberships": {
+        "naming-the-spiritual": {
+          "excerpt": "Churches. Clumsy people. Caring people. Exhausting people.",
+          "rank": 625,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A poem by Don Ray: clumsy, caring, exhausting church people, ignored and stripped to foundations, yet enduring on The Foundation.",
+      "og_description": "Clumsy, caring, exhausting church people, ignored and stripped to foundations, yet enduring on The Foundation.",
+      "title": "The Silly Church",
+      "added": "2026-11-23"
+    },
+    "gods-confusing-will": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "All these people, sincerely believing they are doing God’s will.",
+          "rank": 165,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "All these people, sincerely believing they are doing God’s will.",
+          "rank": 195,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on how invoking God’s will so often brings conflict and condemnation, and why simple compassion may be the surer path.",
+      "og_description": "Invoking God’s will so often brings conflict and condemnation; simple compassion may be the surer path.",
+      "title": "God’s Confusing Will",
+      "added": "2026-11-23"
+    },
+    "hiding-holiness": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "How often does the word \"holiness\" apply to the typical day?",
+          "rank": 95,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "How often does the word \"holiness\" apply to the typical day?",
+          "rank": 95,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray asking where holiness has gone, and whether it waits in the routine of each day: a baby’s grasp, a blossom, an act of patience.",
+      "og_description": "Where has holiness gone? Perhaps it waits in each day: a baby’s grasp, a blossom, an act of patience.",
+      "title": "Hiding Holiness",
+      "added": "2026-11-23"
+    },
+    "shedding-dreams": {
+      "memberships": {
+        "personal-perspective": {
+          "excerpt": "I sit on the stoop content, very content, to watch the beautiful fall colors waving in the warm breeze heralding an approaching weather system.",
+          "rank": 55,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A personal essay by Don Ray: watching fall colors in the breeze, he finds the same person he was as a child, beneath the shed dreams of adulthood.",
+      "og_description": "Watching fall colors in the breeze, the same person as in childhood, beneath the shed dreams of adulthood.",
+      "title": "Shedding Dreams",
+      "added": "2026-11-23"
+    },
+    "too-late": {
+      "memberships": {
+        "poetry": {
+          "excerpt": "Who is it? Where are they? Do they yet exist? Will they exist?",
+          "rank": 65,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A poem by Don Ray: questions about who is yet to come, so much learned but not enough, and the fall colors lingering in the peace of solitude.",
+      "og_description": "Questions about who is yet to come, and the fall colors lingering in the peace of solitude.",
+      "title": "Too Late?",
+      "added": "2026-11-23"
+    },
+    "fading": {
+      "memberships": {
+        "poetry": {
+          "excerpt": "A chime, a single chime. Each life a single chime, seldom heard,",
+          "rank": 75,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short poem by Don Ray: each life a single chime, seldom heard, fading before we are sure we heard it.",
+      "og_description": "Each life a single chime, seldom heard, fading before we are sure we heard it.",
+      "title": "Fading",
+      "added": "2026-11-23"
+    },
+    "storm-of-manipulation": {
+      "memberships": {
+        "poetry": {
+          "excerpt": "The rumble of the storm obscures the chimes, the digital storm, the storm of manipulation.",
+          "rank": 77,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short poem by Don Ray: the digital storm of manipulation that drowned out the chimes, and that we naively welcomed.",
+      "og_description": "The digital storm of manipulation that drowned out the chimes, and that we naively welcomed.",
+      "title": "Storm of Manipulation",
+      "added": "2026-11-23"
+    },
+    "reaching-through-the-ages": {
+      "memberships": {
+        "poetry": {
+          "excerpt": "Reaching through the ages, from one to another, that exquisitely rare connection between souls.",
+          "rank": 145,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "transcendence": {
+          "excerpt": "Reaching through the ages, from one to another, that exquisitely rare connection between souls.",
+          "rank": 55,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "personal-perspective": {
+          "excerpt": "Reaching through the ages, from one to another, that exquisitely rare connection between souls.",
+          "rank": 70,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A poem by Don Ray on the rare connection between souls across centuries, and the hope that these very words may reach someone, healing, from the wreckage.",
+      "og_description": "The rare connection between souls across centuries, and the hope that these words may reach someone from the wreckage.",
+      "title": "Reaching Through the Ages",
+      "added": "2026-11-23"
+    },
+    "words-avoided": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "Words that challenge and send in a new direction? …never welcome…inevitably condemned as heresy or apostasy or unpatriotic in order to avoid hearing them.",
+          "rank": 325,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on why challenging words are rejected, from the original message of Jesus to today, and why rejection testifies to their truth.",
+      "og_description": "Why challenging words are rejected, from the original message of Jesus to today, and why rejection testifies to their truth.",
+      "title": "Words Avoided",
+      "added": "2026-11-23"
+    },
+    "juniper-tribe": {
+      "memberships": {
+        "poetry": {
+          "excerpt": "In a tribe of junipers. This is the safe time, the ancient time. Only bears and coyotes up here.",
+          "rank": 15,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A poem by Don Ray: a Sunday morning hush among junipers on the hillside, safe time, ancient time, future time.",
+      "og_description": "A Sunday morning hush among junipers on the hillside: safe time, ancient time, future time.",
+      "title": "Juniper Tribe",
+      "added": "2026-11-23"
+    },
+    "conflict-and-choice": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "Conflicts, between nations and people, inevitable. Collapse of systems, inevitable.",
+          "rank": 195,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "Conflicts, between nations and people, inevitable. Collapse of systems, inevitable.",
+          "rank": 335,
+          "note": "Wave 1 (Nov 23, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on the conflicting demands of a finite, mortal life: every choice to help leaves something undone, and accepting that takes faith.",
+      "og_description": "Every choice to help leaves something undone; accepting that, in a finite and mortal life, takes faith.",
+      "title": "Conflict and Choice",
+      "added": "2026-11-23"
     }
   },
   "homepage_recent": [
-    "breeze-of-mystery",
-    "no-time-for-grief",
-    "freedom-from-opportunity"
+    "reaching-through-the-ages",
+    "hiding-holiness",
+    "summoned-forth"
   ],
   "_about_ordering": "Authoritative ordering record for the website and the books (author decision, Oct 18, 2026). Within each category, essays sort by rank. categories[slug].arcs names the groups (chapter headings), each starting at the essay given in starts_at; ordering_notes and memberships[...].note record the reasons for the order (from the approved Category Ordering Review, Oct 18, 2026).",
   "_about_category_names": "Since Oct 19, 2026 each category's label is also the name used in the CATEGORIES: header of Drive files. Older files may still use the former descriptive names listed in former_header_names; treat them as the same category. The Foundation label has a no-break space before each en dash so a dash never starts a line.",

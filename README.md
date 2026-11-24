@@ -373,3 +373,12 @@ sitemap.xml
 robots.txt
 .gitignore
 ```
+
+## Update of November 23, 2026 (wave 1 of the old-site pieces)
+
+Twenty pieces recovered from the old blogs and Facebook were added, from the author's resolved finals in the Drive folder "2nd pass finalized material" (combined editing pass, November 2026): Summoned Forth, We Lost It, Trapped Within our Imagined Reality, Growing Through Outrage, Fear in Perspective, Triumph Over the Human Spirit, Vapid Danger, Pending History of Flight, Senseless Comfort, The Silly Church, God’s Confusing Will, Hiding Holiness, Shedding Dreams, Too Late?, Fading, Storm of Manipulation, Reaching Through the Ages, Words Avoided, Juniper Tribe, Conflict and Choice.
+
+- Body text was extracted by script from the finals (exported as .docx, so italics carry over) and checked word for word against them.
+- Normalizations, disclosed: "Trapped Within our Imagined Reality" begins with a capital "Interaction" (the final has a lowercase first letter, caused by an editing suggestion meant for later occurrences); the CATEGORIES line of Conflict and Choice ("Naming the spiritual") was read as the canonical "Naming the Spiritual"; two unresolved suggestions in "We Lost It (Final)" (deleting its copyright lines) were applied, as the convention for unanswered suggestions requires.
+- Placement within categories was chosen by Claude using the ordering tests; each new membership carries a note. Poetry's meta and share descriptions now say "Twenty-six poems".
+- Each new piece has `added: 2026-11-23`, so it appears as new in the RSS feed. The homepage "Recently added" strip shows Reaching Through the Ages, Hiding Holiness and Summoned Forth.
