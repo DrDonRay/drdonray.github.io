@@ -4,8 +4,8 @@
       "label": "Seeing Life",
       "blurb": "Harshness, beauty, despair, Hope.",
       "lede": "Harshness, beauty, despair, Hope.",
-      "meta_description": "Sixty essays and poems by Don Ray on everyday human life — screens, belief, crowds, war, and nature — in its harshness, beauty, despair, and Hope.",
-      "og_description": "Sixty essays and poems by Don Ray on everyday human life — screens, belief, crowds, war, and nature — in its harshness, beauty, despair, and Hope.",
+      "meta_description": "Sixty-eight essays and poems by Don Ray on everyday human life — screens, belief, crowds, war, and nature — in its harshness, beauty, despair, and Hope.",
+      "og_description": "Sixty-eight essays and poems by Don Ray on everyday human life — screens, belief, crowds, war, and nature — in its harshness, beauty, despair, and Hope.",
       "arcs": [
         {
           "label": "Small scenes",
@@ -75,8 +75,8 @@
       "label": "Poetry",
       "blurb": "…or unorthodox attempts at poetry.",
       "lede": "…or unorthodox attempts at poetry.",
-      "meta_description": "Twenty-nine poems by Don Ray, or unorthodox attempts at poetry: small moments, a harsh world, faith tested, and the Mystery behind the questions the essays ask.",
-      "og_description": "Twenty-nine poems by Don Ray, or unorthodox attempts at poetry: small moments, a harsh world, faith tested, and the Mystery behind the questions the essays ask.",
+      "meta_description": "Thirty-five poems by Don Ray, or unorthodox attempts at poetry: small moments, a harsh world, faith tested, and the Mystery behind the questions the essays ask.",
+      "og_description": "Thirty-five poems by Don Ray, or unorthodox attempts at poetry: small moments, a harsh world, faith tested, and the Mystery behind the questions the essays ask.",
       "arcs": [
         {
           "label": "Small moments",
@@ -111,8 +111,8 @@
       "label": "Naming the Spiritual",
       "blurb": "Unorthodox perspectives of realistic faith.",
       "lede": "Unorthodox perspectives of realistic faith.",
-      "meta_description": "Eighty-six essays and poems by Don Ray on faith called by name — scripture, prayer, Yeshu, and the church — unorthodox perspectives of realistic faith.",
-      "og_description": "Eighty-six essays and poems by Don Ray on faith called by name — scripture, prayer, Yeshu, and the church — unorthodox perspectives of realistic faith.",
+      "meta_description": "Ninety-six essays and poems by Don Ray on faith called by name — scripture, prayer, Yeshu, and the church — unorthodox perspectives of realistic faith.",
+      "og_description": "Ninety-six essays and poems by Don Ray on faith called by name — scripture, prayer, Yeshu, and the church — unorthodox perspectives of realistic faith.",
       "arcs": [
         {
           "label": "Presence in Creation",
@@ -166,8 +166,8 @@
       "label": "The Nameless Spiritual",
       "blurb": "An essay journey launched in ordinary moments, carried by tides and winds of life’s storms, finally landing in the Light of Mystery.",
       "lede": "An essay journey launched in ordinary moments, carried by tides and winds of life’s storms, finally landing in the Light of Mystery.",
-      "meta_description": "Sixty-three essays and poems by Don Ray on the sacred found in ordinary moments, without doctrine — a journey through life’s storms to the Light of Mystery.",
-      "og_description": "Sixty-three essays and poems by Don Ray on the sacred found in ordinary moments, without doctrine — a journey through life’s storms to the Light of Mystery.",
+      "meta_description": "Seventy essays and poems by Don Ray on the sacred found in ordinary moments, without doctrine — a journey through life’s storms to the Light of Mystery.",
+      "og_description": "Seventy essays and poems by Don Ray on the sacred found in ordinary moments, without doctrine — a journey through life’s storms to the Light of Mystery.",
       "arcs": [
         {
           "label": "Presence in Light and Nature",
@@ -207,9 +207,9 @@
     "foundation-purpose-meaning-destiny": {
       "label": "Foundation – Purpose – Meaning – Destiny",
       "blurb": "The architecture underneath it all — why we're here, and where it's going.",
-      "lede": "This physical life is after all merely a parable, a corporeal telling of a tale with meanings disguised, a momentary riddle condensing truths eternal. Thirty-four essays and poems, moving from small scenes in Nature and the shape of a single life, through the structure beneath it — Choice, consciousness, and why this world holds so much madness — toward the place of Light that awaits.",
-      "meta_description": "Thirty-four essays and poems by Don Ray tracing the architecture underneath it all — why we're here, and where it's going.",
-      "og_description": "Thirty-four essays and poems by Don Ray tracing the architecture underneath it all — why we're here, and where it's going.",
+      "lede": "This physical life is after all merely a parable, a corporeal telling of a tale with meanings disguised, a momentary riddle condensing truths eternal. Thirty-five essays and poems, moving from small scenes in Nature and the shape of a single life, through the structure beneath it — Choice, consciousness, and why this world holds so much madness — toward the place of Light that awaits.",
+      "meta_description": "Thirty-five essays and poems by Don Ray tracing the architecture underneath it all — why we're here, and where it's going.",
+      "og_description": "Thirty-five essays and poems by Don Ray tracing the architecture underneath it all — why we're here, and where it's going.",
       "arcs": [
         {
           "label": "Glimpses in Nature",
@@ -253,8 +253,8 @@
       "label": "Transcendence",
       "blurb": "Futile attempts to capture the ineffable.",
       "lede": "Futile attempts to capture the ineffable.",
-      "meta_description": "Fifteen essays and poems by Don Ray reaching past the ordinary toward vision and direct address — futile, perhaps, but earnest attempts to capture the ineffable.",
-      "og_description": "Fifteen essays and poems by Don Ray reaching past the ordinary toward vision and direct address — futile, perhaps, but earnest attempts to capture the ineffable.",
+      "meta_description": "Eighteen essays and poems by Don Ray reaching past the ordinary toward vision and direct address — futile, perhaps, but earnest attempts to capture the ineffable.",
+      "og_description": "Eighteen essays and poems by Don Ray reaching past the ordinary toward vision and direct address — futile, perhaps, but earnest attempts to capture the ineffable.",
       "arcs": [
         {
           "label": "Grounded moments",
@@ -2793,12 +2793,347 @@
       "og_description": "A champion skier’s shock, the illusion of plans, death as the ultimate insult, and Love as the one constant through it all.",
       "title": "One Constant",
       "added": "2026-12-01"
+    },
+    "cruel-shepherds": {
+      "memberships": {
+        "transcendence": {
+          "excerpt": "A little insight this morning. Insight into the tragic sheep-like nature of this spiritual generation.",
+          "rank": 45,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on a sheep-like spiritual generation and the cruel shepherds who lead it, and the quiet trust that we are not asked to do what we cannot do.",
+      "og_description": "A sheep-like generation, cruel shepherds with powerful tools, and the trust that we are not asked to do what we cannot do.",
+      "title": "Cruel Shepherds",
+      "added": "2026-12-02"
+    },
+    "touch-eternal": {
+      "memberships": {
+        "transcendence": {
+          "excerpt": "So precious, so precious. Warm, soft, fuzzy, miraculous gift of God, watching the screen in the dark as I type.",
+          "rank": 25,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "poetry": {
+          "excerpt": "So precious, so precious. Warm, soft, fuzzy, miraculous gift of God, watching the screen in the dark as I type.",
+          "rank": 142,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A poem by Don Ray: a small, warm touch in the dark before the day begins becomes the briefest of eternal previews, when all will be touch.",
+      "og_description": "A small, warm touch in the dark becomes the briefest of eternal previews, when all will be touch.",
+      "title": "Touch Eternal",
+      "added": "2026-12-02"
+    },
+    "foolish-faith": {
+      "memberships": {
+        "naming-the-spiritual": {
+          "excerpt": "Faith abides, in sorrowing and grieving hearts, hearts waiting, hearts knowing.",
+          "rank": 302,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A poem and short essay by Don Ray: demons in human form, a faith with no rational argument, and why sacrificial, compassionate faith survives anyway.",
+      "og_description": "Demons in human form, a faith with no rational argument, and why sacrificial, compassionate faith survives anyway.",
+      "title": "Foolish Faith",
+      "added": "2026-12-02"
+    },
+    "candles": {
+      "memberships": {
+        "naming-the-spiritual": {
+          "excerpt": "Grim the moment, but bright the promise.",
+          "rank": 505,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "transcendence": {
+          "excerpt": "Grim the moment, but bright the promise.",
+          "rank": 85,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "poetry": {
+          "excerpt": "Grim the moment, but bright the promise.",
+          "rank": 125,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A poem by Don Ray: blessed pre-dawn communion, and the beauty of the candles, imperfect children struggling to emerge, while waiting in the cold and dark for sunrise.",
+      "og_description": "Pre-dawn communion, and the beauty of the candles, imperfect children struggling to emerge, while waiting for sunrise.",
+      "title": "Candles",
+      "added": "2026-12-02"
+    },
+    "almost-forgotten-words": {
+      "memberships": {
+        "naming-the-spiritual": {
+          "excerpt": "We all long for peace. But with the slightest miscommunication wars erupt, within the household or between nations.",
+          "rank": 232,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on how little we listen, and how the impractical admonition to turn the other cheek still makes us squirm, and still makes a difference.",
+      "og_description": "How little we listen, and how the impractical admonition to turn the other cheek still makes us squirm, and a difference.",
+      "title": "Almost Forgotten Words",
+      "added": "2026-12-02"
+    },
+    "specific-answers": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "We demand specific answers of our gods. When we don't get specific answers, we make them up.",
+          "rank": 477,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "We demand specific answers of our gods. When we don't get specific answers, we make them up.",
+          "rank": 192,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray: we demand specific answers of our gods, charlatans supply them, and beneath it all something incomprehensible calls and waits.",
+      "og_description": "We demand specific answers of our gods, charlatans supply them, and something incomprehensible calls and waits.",
+      "title": "Specific Answers",
+      "added": "2026-12-02"
+    },
+    "the-world-makes-perfect-sense": {
+      "memberships": {
+        "foundation-purpose-meaning-destiny": {
+          "excerpt": "Somehow it all kind of makes sense, which is profoundly surprising.",
+          "rank": 135,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "the-nameless-spiritual": {
+          "excerpt": "Somehow it all kind of makes sense, which is profoundly surprising.",
+          "rank": 197,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "Somehow it all kind of makes sense, which is profoundly surprising.",
+          "rank": 337,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray: conflict between people and within our minds as the necessary price of real freedom and individuality, and the Choice to seek Unity.",
+      "og_description": "Conflict between people and within our minds as the price of real freedom and individuality, and the Choice to seek Unity.",
+      "title": "The World Makes Perfect Sense",
+      "added": "2026-12-02"
+    },
+    "threads-of-smoke": {
+      "memberships": {
+        "poetry": {
+          "excerpt": "Life. Death. Defining time. Moments gone before recognized, cherished only in their departure.",
+          "rank": 73,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short poem by Don Ray: moments cherished only in their departure, fading images sewn together with wisps of smoke to create what we call our life.",
+      "og_description": "Moments cherished only in their departure, sewn together with wisps of smoke to create what we call our life.",
+      "title": "Threads of Smoke",
+      "added": "2026-12-02"
+    },
+    "visual-seductions": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "How is it that so much that looks so appealing in this worldly life turns out to be so appalling?",
+          "rank": 175,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "seeing-life": {
+          "excerpt": "How is it that so much that looks so appealing in this worldly life turns out to be so appalling?",
+          "rank": 222,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on crisp uniforms, football colors, fighter jets and beautiful cars as the shiny fruit of the Garden, and learning to see eternal beauty.",
+      "og_description": "Crisp uniforms, football colors, fighter jets and beautiful cars as the shiny fruit of the Garden, and learning to see eternal beauty.",
+      "title": "Visual Seductions",
+      "added": "2026-12-02"
+    },
+    "endangered-thinking": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "But even endemic species become endangered.",
+          "rank": 175,
+          "note": "Wave 4 (Dec 2, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray, written in 2017: our species’ readiness to swallow false beliefs now threatens civilization, and critical thinking is a belief worth spreading.",
+      "og_description": "Our readiness to swallow false beliefs now threatens civilization; critical thinking is a belief worth spreading.",
+      "title": "Endangered Thinking",
+      "added": "2026-12-02"
+    },
+    "coalescing-confluence-of-circumstance": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "Coalescing confluence of circumstance: isn’t that what leads much of our lives?...that and disruptive shocks.",
+          "rank": 191,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "Coalescing confluence of circumstance: isn’t that what leads much of our lives?...that and disruptive shocks.",
+          "rank": 331,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray: our lives led more by coalescing circumstance than by conscious choice, and our real freedom in which currents we open ourselves to.",
+      "og_description": "Lives led more by coalescing circumstance than by choice, and our real freedom in which currents we let touch us.",
+      "title": "Coalescing Confluence of Circumstance",
+      "added": "2026-12-03"
+    },
+    "influence": {
+      "memberships": {
+        "poetry": {
+          "excerpt": "Do not pretend every word does not matter.",
+          "rank": 147,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short poem by Don Ray: not speeches and policies but a word, a touch, an expression, the influence seen in a child’s eyes made brighter or dimmer.",
+      "og_description": "Not speeches and policies but a word, a touch, an expression: influence seen in a child’s eyes made brighter or dimmer.",
+      "title": "Influence",
+      "added": "2026-12-03"
+    },
+    "evolution-within-the-revolution": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "An invisible dropped bit can cost a lifetime’s work, a technician’s job, or a company’s future.",
+          "rank": 181,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray, written during a long computer repair: biology forgives mutation, digital systems do not, so we must choose consciously what we become.",
+      "og_description": "Biology forgives mutation, digital systems do not, so we must choose consciously what we become.",
+      "title": "Evolution Within the Revolution",
+      "added": "2026-12-03"
+    },
+    "the-threat-of-the-refugee-crisis": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "Many of us would like to think this nation is still a nation of courage and compassion, the “home of the brave”, the “good guys”.",
+          "rank": 285,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "An essay by Don Ray, written during the 2016 campaign: the real threat is that fear turns us from courage and compassion, and victory is counted in lives saved.",
+      "og_description": "Written during the 2016 campaign: the real threat is fear turning us from courage and compassion; victory is counted in lives saved.",
+      "title": "The Threat of the Refugee Crisis",
+      "added": "2026-12-03"
+    },
+    "courage-walks-alone": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "But an older gentleman walks alone, dignified in his crisp, new, pink-and-white t-shirt.",
+          "rank": 55,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray: crowds in pink at a breast cancer race, and one dignified older man in a new pink-and-white shirt who arrives alone and will leave alone.",
+      "og_description": "Crowds in pink at a breast cancer race, and one dignified older man who arrives alone and will leave alone.",
+      "title": "Courage Walks Alone",
+      "added": "2026-12-03"
+    },
+    "light": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "Blame not the Light for the darkness.",
+          "rank": 97,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "Blame not the Light for the darkness.",
+          "rank": 97,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A poem by Don Ray: darkness fills the world like water a basin, yet Light is everywhere, visible only when we absorb it, reflect it, transmit it.",
+      "og_description": "Darkness fills the world like water a basin, yet Light is everywhere, visible only when we absorb it, reflect it, transmit it.",
+      "title": "Light",
+      "added": "2026-12-03"
+    },
+    "humans": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "The worst of humanity, the best of humanity, both appearing at the most unexpected times.",
+          "rank": 425,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "The worst of humanity, the best of humanity, both appearing at the most unexpected times.",
+          "rank": 612,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "seeing-life": {
+          "excerpt": "The worst of humanity, the best of humanity, both appearing at the most unexpected times.",
+          "rank": 195,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "poetry": {
+          "excerpt": "The worst of humanity, the best of humanity, both appearing at the most unexpected times.",
+          "rank": 105,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A poem by Don Ray on this dangerous species of potential children of God, cruel and generous by turns, and why connection with God demands connection with them.",
+      "og_description": "Cruel and generous by turns, these potential children of God, and why connection with God demands connection with them.",
+      "title": "Humans",
+      "added": "2026-12-03"
+    },
+    "flickering-faith": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "Our faith like the candle flame, flickers in the terror-filled storms of world’s dark night.",
+          "rank": 157,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "Our faith like the candle flame, flickers in the terror-filled storms of world’s dark night.",
+          "rank": 306,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "seeing-life": {
+          "excerpt": "Our faith like the candle flame, flickers in the terror-filled storms of world’s dark night.",
+          "rank": 267,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "poetry": {
+          "excerpt": "Our faith like the candle flame, flickers in the terror-filled storms of world’s dark night.",
+          "rank": 123,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short poem by Don Ray, written on the evening of the Newtown school shooting: our faith, like a candle flame, flickers in the storm and endures to set the world alight.",
+      "og_description": "Written the evening of the Newtown shooting: faith, like a candle flame, flickers in the storm and endures to set the world alight.",
+      "title": "Flickering Faith",
+      "added": "2026-12-03"
+    },
+    "hollow-busyness": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "“Hollow busyness”. That is my new watchword summarizing modern United States society.",
+          "rank": 97,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on the whirlwind of activity that answers every \"what are you doing?\" and hides the hollow core of modern life.",
+      "og_description": "The whirlwind of activity that answers every \"what are you doing?\" and hides the hollow core of modern life.",
+      "title": "Hollow Busyness",
+      "added": "2026-12-03"
+    },
+    "science-and-religion": {
+      "memberships": {
+        "naming-the-spiritual": {
+          "excerpt": "The beauty of science: it offers a mutually shared faith. You can see my data and replicate my experiments.",
+          "rank": 198,
+          "note": "Wave 5 (Dec 3, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray: science wins the debate because its evidence is shared; religion would too if it shared love, hope, healing, forgiveness and compassion.",
+      "og_description": "Science wins because its evidence is shared; religion would too if it shared love, hope, healing, forgiveness and compassion.",
+      "title": "Science and Religion",
+      "added": "2026-12-03"
     }
   },
   "homepage_recent": [
-    "surprising-peace",
-    "dark-run",
-    "i-am-right-you-are-wrong"
+    "humans",
+    "light",
+    "courage-walks-alone"
   ],
   "_about_ordering": "Authoritative ordering record for the website and the books (author decision, Oct 18, 2026). Within each category, essays sort by rank. categories[slug].arcs names the groups (chapter headings), each starting at the essay given in starts_at; ordering_notes and memberships[...].note record the reasons for the order (from the approved Category Ordering Review, Oct 18, 2026).",
   "_about_category_names": "Since Oct 19, 2026 each category's label is also the name used in the CATEGORIES: header of Drive files. Older files may still use the former descriptive names listed in former_header_names; treat them as the same category. The Foundation label has a no-break space before each en dash so a dash never starts a line.",
