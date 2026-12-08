@@ -304,6 +304,7 @@ mark { background: var(--accent-soft); color: inherit; padding: 0 0.1em; border-
 }
 .page-head h1 { margin: 0.25rem 0 0.6rem; }
 .page-head p.lede { color: var(--ink-soft); max-width: 46rem; font-size: 1.05rem; }
+.page-head p.epigraph { font-family: "Lora", Georgia, serif; font-style: italic; color: var(--ink-soft); max-width: 40rem; font-size: 1.05rem; line-height: 1.6; margin: 0 0 1rem; padding-left: 1rem; border-left: 3px solid var(--accent); }
 
 .category-grid {
   max-width: var(--max-wide);

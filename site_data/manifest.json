@@ -4,8 +4,8 @@
       "label": "Seeing Life",
       "blurb": "Harshness, beauty, despair, Hope.",
       "lede": "Harshness, beauty, despair, Hope.",
-      "meta_description": "Sixty-eight essays and poems by Don Ray on everyday human life — screens, belief, crowds, war, and nature — in its harshness, beauty, despair, and Hope.",
-      "og_description": "Sixty-eight essays and poems by Don Ray on everyday human life — screens, belief, crowds, war, and nature — in its harshness, beauty, despair, and Hope.",
+      "meta_description": "Seventy-four essays and poems by Don Ray on everyday human life — screens, belief, crowds, war, and nature — in its harshness, beauty, despair, and Hope.",
+      "og_description": "Seventy-four essays and poems by Don Ray on everyday human life — screens, belief, crowds, war, and nature — in its harshness, beauty, despair, and Hope.",
       "arcs": [
         {
           "label": "Small scenes",
@@ -54,9 +54,9 @@
     "personal-perspective": {
       "label": "Personal Perspective",
       "blurb": "Close, first-person vignettes — mostly animals, mostly mornings.",
-      "lede": "Nine close, first-person vignettes — mostly animals, mostly mornings. Ordered from the most concrete and observational to the most abstract, each finds something larger inside a small, specific scene.",
-      "meta_description": "Nine close, first-person essays by Don Ray on animals, mornings, and the ordinary moments that carry more than they seem to.",
-      "og_description": "Nine close, first-person essays by Don Ray on animals, mornings, and the ordinary moments that carry more than they seem to.",
+      "lede": "Eighteen close, first-person vignettes — mostly animals, mostly mornings. Ordered from the most concrete and observational to the most abstract, each finds something larger inside a small, specific scene.",
+      "meta_description": "Eighteen close, first-person essays by Don Ray on animals, mornings, and the ordinary moments that carry more than they seem to.",
+      "og_description": "Eighteen close, first-person essays by Don Ray on animals, mornings, and the ordinary moments that carry more than they seem to.",
       "arcs": [
         {
           "label": "Animal mornings",
@@ -75,8 +75,8 @@
       "label": "Poetry",
       "blurb": "…or unorthodox attempts at poetry.",
       "lede": "…or unorthodox attempts at poetry.",
-      "meta_description": "Thirty-five poems by Don Ray, or unorthodox attempts at poetry: small moments, a harsh world, faith tested, and the Mystery behind the questions the essays ask.",
-      "og_description": "Thirty-five poems by Don Ray, or unorthodox attempts at poetry: small moments, a harsh world, faith tested, and the Mystery behind the questions the essays ask.",
+      "meta_description": "Thirty-seven poems by Don Ray, or unorthodox attempts at poetry: small moments, a harsh world, faith tested, and the Mystery behind the questions the essays ask.",
+      "og_description": "Thirty-seven poems by Don Ray, or unorthodox attempts at poetry: small moments, a harsh world, faith tested, and the Mystery behind the questions the essays ask.",
       "arcs": [
         {
           "label": "Small moments",
@@ -111,8 +111,8 @@
       "label": "Naming the Spiritual",
       "blurb": "Unorthodox perspectives of realistic faith.",
       "lede": "Unorthodox perspectives of realistic faith.",
-      "meta_description": "Ninety-six essays and poems by Don Ray on faith called by name — scripture, prayer, Yeshu, and the church — unorthodox perspectives of realistic faith.",
-      "og_description": "Ninety-six essays and poems by Don Ray on faith called by name — scripture, prayer, Yeshu, and the church — unorthodox perspectives of realistic faith.",
+      "meta_description": "One hundred and two essays and poems by Don Ray on faith called by name — scripture, prayer, Yeshu, and the church — unorthodox perspectives of realistic faith.",
+      "og_description": "One hundred and two essays and poems by Don Ray on faith called by name — scripture, prayer, Yeshu, and the church — unorthodox perspectives of realistic faith.",
       "arcs": [
         {
           "label": "Presence in Creation",
@@ -160,14 +160,15 @@
       ],
       "former_slugs": [
         "spiritual-with-religion"
-      ]
+      ],
+      "epigraph": "Our worldly physical lives are like tracks on a beach, of no enduring value, quickly erased by the tides of time, but revealing the direction our eternal souls are walking."
     },
     "the-nameless-spiritual": {
       "label": "The Nameless Spiritual",
       "blurb": "An essay journey launched in ordinary moments, carried by tides and winds of life’s storms, finally landing in the Light of Mystery.",
       "lede": "An essay journey launched in ordinary moments, carried by tides and winds of life’s storms, finally landing in the Light of Mystery.",
-      "meta_description": "Seventy essays and poems by Don Ray on the sacred found in ordinary moments, without doctrine — a journey through life’s storms to the Light of Mystery.",
-      "og_description": "Seventy essays and poems by Don Ray on the sacred found in ordinary moments, without doctrine — a journey through life’s storms to the Light of Mystery.",
+      "meta_description": "Seventy-seven essays and poems by Don Ray on the sacred found in ordinary moments, without doctrine — a journey through life’s storms to the Light of Mystery.",
+      "og_description": "Seventy-seven essays and poems by Don Ray on the sacred found in ordinary moments, without doctrine — a journey through life’s storms to the Light of Mystery.",
       "arcs": [
         {
           "label": "Presence in Light and Nature",
@@ -202,14 +203,15 @@
       ],
       "former_slugs": [
         "spiritual-without-religion"
-      ]
+      ],
+      "epigraph": "Our worldly physical lives are like tracks on a beach, of no enduring value, quickly erased by the tides of time, but revealing the direction our eternal souls are walking."
     },
     "foundation-purpose-meaning-destiny": {
       "label": "Foundation – Purpose – Meaning – Destiny",
       "blurb": "The architecture underneath it all — why we're here, and where it's going.",
-      "lede": "This physical life is after all merely a parable, a corporeal telling of a tale with meanings disguised, a momentary riddle condensing truths eternal. Thirty-five essays and poems, moving from small scenes in Nature and the shape of a single life, through the structure beneath it — Choice, consciousness, and why this world holds so much madness — toward the place of Light that awaits.",
-      "meta_description": "Thirty-five essays and poems by Don Ray tracing the architecture underneath it all — why we're here, and where it's going.",
-      "og_description": "Thirty-five essays and poems by Don Ray tracing the architecture underneath it all — why we're here, and where it's going.",
+      "lede": "This physical life is after all merely a parable, a corporeal telling of a tale with meanings disguised, a momentary riddle condensing truths eternal. Thirty-eight essays and poems, moving from small scenes in Nature and the shape of a single life, through the structure beneath it — Choice, consciousness, and why this world holds so much madness — toward the place of Light that awaits.",
+      "meta_description": "Thirty-eight essays and poems by Don Ray tracing the architecture underneath it all — why we're here, and where it's going.",
+      "og_description": "Thirty-eight essays and poems by Don Ray tracing the architecture underneath it all — why we're here, and where it's going.",
       "arcs": [
         {
           "label": "Glimpses in Nature",
@@ -247,7 +249,8 @@
       ],
       "former_slugs": [
         "structure-of-the-purpose-and-destiny-of-life"
-      ]
+      ],
+      "epigraph": "Our worldly physical lives are like tracks on a beach, of no enduring value, quickly erased by the tides of time, but revealing the direction our eternal souls are walking."
     },
     "transcendence": {
       "label": "Transcendence",
@@ -3128,12 +3131,313 @@
       "og_description": "Science wins because its evidence is shared; religion would too if it shared love, hope, healing, forgiveness and compassion.",
       "title": "Science and Religion",
       "added": "2026-12-03"
+    },
+    "cranial-caucus": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "Good grief, can consciousness really be so complicated?!",
+          "rank": 235,
+          "note": "Wave 6 (Dec 4, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "personal-perspective": {
+          "excerpt": "Good grief, can consciousness really be so complicated?!",
+          "rank": 57,
+          "note": "Wave 6 (Dec 4, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A playful essay by Don Ray: the mind as an unruly parliament of genes, instincts and hungers, where the \"I\" chairs the morning session and briefly tables Hunger’s motion to adjourn.",
+      "og_description": "The mind as an unruly parliament of genes, instincts and hungers, with the \"I\" as its weak but persistent chairperson.",
+      "title": "Cranial Caucus",
+      "added": "2026-12-04"
+    },
+    "jesus-despair": {
+      "memberships": {
+        "naming-the-spiritual": {
+          "excerpt": "We hear the hopelessness and resignation of Yeshu the Christos, and we know we are not alone in our own hopelessness and resignation.",
+          "rank": 265,
+          "note": "Wave 6 (Dec 4, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray imagining the weariness and resignation of Yeshu (Jesus) at human blindness, and finding in it companionship for our own.",
+      "og_description": "Yeshu’s weariness and resignation at human blindness, and the companionship it offers ours, while the Invitation still stands.",
+      "title": "Jesus' Despair",
+      "added": "2026-12-04"
+    },
+    "hugged-by-trees": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "In perfection of harmony these old trees judge not. Still and quiet and peaceful they stand, teaching one more lesson.",
+          "rank": 335,
+          "note": "Wave 6 (Dec 4, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray: old trees as a record of a whole life reaching for Light, breathing with us, and wood as the hidden foundation of civilization, a call to humility.",
+      "og_description": "Old trees as a record of a life reaching for Light, breathing with us, and a quiet call to humility.",
+      "title": "Hugged by Trees",
+      "added": "2026-12-04"
+    },
+    "perceiving-purpose": {
+      "memberships": {
+        "foundation-purpose-meaning-destiny": {
+          "excerpt": "Today I recognize that there before us is displayed a model representing all existence.",
+          "rank": 65,
+          "note": "Wave 6 (Dec 4, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "the-nameless-spiritual": {
+          "excerpt": "Today I recognize that there before us is displayed a model representing all existence.",
+          "rank": 112,
+          "note": "Wave 6 (Dec 4, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "seeing-life": {
+          "excerpt": "Today I recognize that there before us is displayed a model representing all existence.",
+          "rank": 337,
+          "note": "Wave 6 (Dec 4, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray: a canyon of trees as a model of all existence, chaotic branching with one direction toward the light, and the Purpose we may sense in laughter and compassion.",
+      "og_description": "A canyon of trees as a model of existence: chaotic branching with one direction, and the Purpose we may sense in laughter and compassion.",
+      "title": "Perceiving Purpose",
+      "added": "2026-12-04"
+    },
+    "meeting-place-of-the-gods": {
+      "memberships": {
+        "foundation-purpose-meaning-destiny": {
+          "excerpt": "Surely there would be clash and conflict, for aren’t gods used to having their own way?",
+          "rank": 155,
+          "note": "Wave 6 (Dec 4, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "the-nameless-spiritual": {
+          "excerpt": "Surely there would be clash and conflict, for aren’t gods used to having their own way?",
+          "rank": 345,
+          "note": "Wave 6 (Dec 4, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray: gods of consciousness leave the lonely Void of their own omnipotence for a world of rules and interaction, and through clash and struggle, Love is born.",
+      "og_description": "Gods of consciousness leave the lonely Void of omnipotence for a world of rules and interaction, where Love is born.",
+      "title": "Meeting Place of the Gods",
+      "added": "2026-12-04"
+    },
+    "choose-your-ticket-auschwitz-or-the-roman-colosseum": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "Society’s attitude toward Auschwitz and the Roman Colosseum may tell us something about ourselves.",
+          "rank": 262,
+          "note": "Wave 6 (Dec 4, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray: two sites of mass death, one a somber pilgrimage and one a smiling photo op, and what the difference says about us and our own stadiums.",
+      "og_description": "Two sites of mass death, one a somber pilgrimage and one a smiling photo op, and what the difference says about us.",
+      "title": "Choose Your Ticket: Auschwitz or the Roman Colosseum",
+      "added": "2026-12-04"
+    },
+    "erosion-of-freedom": {
+      "memberships": {
+        "seeing-life": {
+          "excerpt": "As I watch the inordinate amount of advertising and the unrelenting torrent of banal, contrived, superficial, manipulative programming, I feel I have landed in some dystopian society described in a science fiction novel of my youth.",
+          "rank": 115,
+          "note": "Wave 6 (Dec 4, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray on too much television, with 1950s warnings from Adlai Stevenson and Whitney Griswold that freedom was being traded for comfort and manipulation.",
+      "og_description": "Too much television, and 1950s warnings that freedom was being traded for comfort and mass manipulation.",
+      "title": "Erosion of Freedom",
+      "added": "2026-12-04"
+    },
+    "sunrise-storm": {
+      "memberships": {
+        "foundation-purpose-meaning-destiny": {
+          "excerpt": "This is the stuff of great change, life-giving change, for life is change.",
+          "rank": 245,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "the-nameless-spiritual": {
+          "excerpt": "This is the stuff of great change, life-giving change, for life is change.",
+          "rank": 292,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "This is the stuff of great change, life-giving change, for life is change.",
+          "rank": 512,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "poetry": {
+          "excerpt": "This is the stuff of great change, life-giving change, for life is change.",
+          "rank": 132,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A poem by Don Ray: sunrise on the ridge as a storm gathers, gray ranks marching on the peaks, until the light of the Source calls new life to rise.",
+      "og_description": "Sunrise on the ridge as a storm gathers, until the light of the Source calls new life to rise.",
+      "title": "Sunrise Storm",
+      "added": "2026-12-06"
+    },
+    "shaping-the-one-constant": {
+      "memberships": {
+        "personal-perspective": {
+          "excerpt": "That reliable constant is our own self and identity.",
+          "rank": 58,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A personal essay by Don Ray: vivid dreams and life’s sudden plot twists, and the one constant we carry from scene to scene, a self we can choose to shape.",
+      "og_description": "Vivid dreams and life’s sudden plot twists, and the one constant we carry from scene to scene: a self we can choose.",
+      "title": "Shaping the One Constant",
+      "added": "2026-12-06"
+    },
+    "chasing-our-spiritual-tales": {
+      "memberships": {
+        "personal-perspective": {
+          "excerpt": "Round and round like a dog chasing its tail I pursue the answers to the mysteries of life, until I fall down in spinning spiritual dizziness.",
+          "rank": 65,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A personal essay by Don Ray: a migraine day spent chasing life’s big questions like a dog chasing its tail, and why sharing our answers matters.",
+      "og_description": "Chasing life’s big questions like a dog chasing its tail, and why sharing our answers matters.",
+      "title": "Chasing Our Spiritual Tales",
+      "added": "2026-12-06"
+    },
+    "hawks": {
+      "memberships": {
+        "personal-perspective": {
+          "excerpt": "It is the morning hawk show, glorious and majestic and playful.",
+          "rank": 35,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A summer journal by Don Ray: juvenile hawks at the spring, a hawk swooping past his head, hummingbirds and falcons, and a closing burst of thanks.",
+      "og_description": "A summer journal: juvenile hawks at the spring, a hawk swooping past, hummingbirds and falcons, and a burst of thanks.",
+      "title": "Hawks",
+      "added": "2026-12-06"
+    },
+    "potential": {
+      "memberships": {
+        "the-nameless-spiritual": {
+          "excerpt": "Well hidden we keep that potential, hidden under the blanket of our fear, well justified fear of each other.",
+          "rank": 297,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "Well hidden we keep that potential, hidden under the blanket of our fear, well justified fear of each other.",
+          "rank": 517,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "poetry": {
+          "excerpt": "Well hidden we keep that potential, hidden under the blanket of our fear, well justified fear of each other.",
+          "rank": 137,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A poem by Don Ray: a moment at the spring with the sound of shelling beneath it, the Spirit hidden in each of us, and the prayer to live the answer.",
+      "og_description": "A moment at the spring, the Spirit hidden in each of us under fear and loneliness, and the prayer to live the answer.",
+      "title": "Potential",
+      "added": "2026-12-06"
+    },
+    "mid-day-juniper": {
+      "memberships": {
+        "personal-perspective": {
+          "excerpt": "Surrendering to the blessings. They are all blessings you know, the interruptions and conversations and unplanned commitments.",
+          "rank": 51,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short poem by Don Ray: surrendering to the blessings of interruptions and unplanned commitments, and letting another miracle unfold.",
+      "og_description": "Surrendering to the blessings of interruptions and unplanned commitments, and letting another miracle unfold.",
+      "title": "Mid-day. Juniper",
+      "added": "2026-12-06"
+    },
+    "conscious-criteria": {
+      "memberships": {
+        "personal-perspective": {
+          "excerpt": "How do I incorporate pain and suffering into my definition of consciousness as a mental state entailing free-will choice?",
+          "rank": 59,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray working out whether pain we cannot respond to is conscious, with the example of his stroke-induced blind spot.",
+      "og_description": "Is pain we cannot respond to conscious? A careful answer, with the example of a stroke-induced blind spot.",
+      "title": "Conscious Criteria",
+      "added": "2026-12-06"
+    },
+    "good-and-evil": {
+      "memberships": {
+        "personal-perspective": {
+          "excerpt": "Dare I thank God for my good fortune? Dare I not?",
+          "rank": 52,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "the-nameless-spiritual": {
+          "excerpt": "Dare I thank God for my good fortune? Dare I not?",
+          "rank": 215,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "Dare I thank God for my good fortune? Dare I not?",
+          "rank": 385,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray: a peaceful sunrise at the pond while news of an earthquake’s toll arrives, and the Garden’s promise that we would know good from evil.",
+      "og_description": "A peaceful sunrise at the pond while news of an earthquake’s toll arrives, and the Choice of how to respond.",
+      "title": "Good and Evil",
+      "added": "2026-12-06"
+    },
+    "helping-at-hand": {
+      "memberships": {
+        "personal-perspective": {
+          "excerpt": "Sometimes it's OK to just help, to just help a blind kitty or recovering friend or inept acquaintance or ignorant child or addicted adult.",
+          "rank": 53,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "the-nameless-spiritual": {
+          "excerpt": "Sometimes it's OK to just help, to just help a blind kitty or recovering friend or inept acquaintance or ignorant child or addicted adult.",
+          "rank": 427,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "Sometimes it's OK to just help, to just help a blind kitty or recovering friend or inept acquaintance or ignorant child or addicted adult.",
+          "rank": 617,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "seeing-life": {
+          "excerpt": "Sometimes it's OK to just help, to just help a blind kitty or recovering friend or inept acquaintance or ignorant child or addicted adult.",
+          "rank": 422,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short piece by Don Ray: permission simply to help, a few lines on light in the dark, and how kindness shines brightest in crisis.",
+      "og_description": "Permission simply to help, and how kindness and compassion shine brightest in crisis.",
+      "title": "Helping at Hand",
+      "added": "2026-12-06"
+    },
+    "beyond-knowledge": {
+      "memberships": {
+        "personal-perspective": {
+          "excerpt": "Imagine not having to try to understand. Imagine simply being in full awareness and consciousness in the Truth of Reality.",
+          "rank": 56,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "the-nameless-spiritual": {
+          "excerpt": "Imagine not having to try to understand. Imagine simply being in full awareness and consciousness in the Truth of Reality.",
+          "rank": 476,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        },
+        "naming-the-spiritual": {
+          "excerpt": "Imagine not having to try to understand. Imagine simply being in full awareness and consciousness in the Truth of Reality.",
+          "rank": 167,
+          "note": "Wave 7 (Dec 6, 2026): placed by Claude; see claude/website-wave-log.md"
+        }
+      },
+      "meta_description": "A short essay by Don Ray: imagining understanding so complete that models and beliefs would only hide Reality, and finding the nearest thing in loving embrace.",
+      "og_description": "Understanding so complete that beliefs would only hide Reality, and the nearest thing to it: loving embrace.",
+      "title": "Beyond Knowledge",
+      "added": "2026-12-06"
     }
   },
   "homepage_recent": [
-    "humans",
-    "light",
-    "courage-walks-alone"
+    "hawks",
+    "sunrise-storm",
+    "good-and-evil"
   ],
   "_about_ordering": "Authoritative ordering record for the website and the books (author decision, Oct 18, 2026). Within each category, essays sort by rank. categories[slug].arcs names the groups (chapter headings), each starting at the essay given in starts_at; ordering_notes and memberships[...].note record the reasons for the order (from the approved Category Ordering Review, Oct 18, 2026).",
   "_about_category_names": "Since Oct 19, 2026 each category's label is also the name used in the CATEGORIES: header of Drive files. Older files may still use the former descriptive names listed in former_header_names; treat them as the same category. The Foundation label has a no-break space before each en dash so a dash never starts a line.",

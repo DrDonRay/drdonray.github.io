@@ -154,7 +154,7 @@ HEAD_CATEGORY_TMPL = """<!DOCTYPE html>
 <main id="main">
   <div class="page-head">
     <h1>{label}</h1>
-    <p class="lede">{lede}</p>
+{epigraph}    <p class="lede">{lede}</p>
   </div>
 
   <div class="essay-list">

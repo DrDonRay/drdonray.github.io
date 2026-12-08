@@ -166,6 +166,8 @@ def generate_category_page(m, cat_slug):
         meta_description=esc_attr(cat.get("meta_description") or ""),
         og_description=esc_attr(cat.get("og_description") or ""),
         lede=esc(cat.get("lede") or ""),
+        # optional introductory line above the description (author's request, Dec 6, 2026: "Tracks")
+        epigraph=(f'    <p class="epigraph">{esc(cat["epigraph"])}</p>\n' if cat.get("epigraph") else ""),
         rows="\n".join(rows),
     )
     with open(os.path.join(CAT_DIR, f"{cat_slug}.html"), "w", encoding="utf-8") as f:
